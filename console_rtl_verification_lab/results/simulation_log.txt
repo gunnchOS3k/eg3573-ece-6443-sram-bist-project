@@ -1,0 +1,18 @@
+# SAMPLE EXPECTED SMOKE-TEST LOG (not from a live tool run unless run_sim_smoke.sh executed)
+#
+# Label: expected_pass_reference
+# Simulator: iverilog -g2012 (or equivalent SystemVerilog-capable tool)
+# Purpose: documentation reference for VERIFICATION_PLAN.md pass criteria
+
+=== Building tb_sram_bist ===
+=== Running tb_sram_bist ===
+[TB_SRAM_BIST] Starting smoke BIST run
+[TB_SRAM_BIST] PASS — all blanket/checkerboard patterns succeeded
+
+=== Building tb_fb_reg ===
+=== Running tb_fb_reg ===
+[TB_FB_REG] Reset defaults width=320 height=240
+[TB_FB_REG] PASS — width programmed and observable
+[TB_FB_REG] PASS — swap ack reflected in status
+
+# End of expected smoke log — both testbenches finished without SVA $error
